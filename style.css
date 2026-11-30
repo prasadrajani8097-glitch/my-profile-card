@@ -1,0 +1,182 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Default Dark Theme */
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg,#bf4ace, #8b3da3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+/* Main Container */
+.container {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* Theme Buttons */
+.theme-buttons {
+    margin-bottom: 12px;
+}
+
+.theme-buttons button {
+    border: none;
+    padding: 10px 18px;
+    margin: 0 4px;
+    border-radius: 25px;
+    background: #237762;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.theme-buttons button:hover {
+    transform: scale(1.08);
+}
+
+/* Profile Card */
+.profile-card {
+    width: 320px;
+    background: #8aa1ca;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    transition: 0.4s;
+}
+
+/* Profile Content */
+.profile-content {
+    padding: 25px 25px 20px;
+}
+
+/* Profile Image */
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f14fa0;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+/* Name */
+.profile-content h2 {
+    color: white;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+/* Bio */
+.bio {
+    color: #1eeed2;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* Contact Button */
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #3d4758;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: #56647a;
+}
+
+.contact-btn img {
+    width: 14px;
+    height: 14px;
+}
+
+/* Social Links */
+.social-links {
+    background: #252c39;
+    padding: 17px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-links a {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #3b4555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    transform: translateY(-5px);
+    background: #59677b;
+}
+
+.social-links img {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+}
+
+/* Light Theme */
+body.light-mode {
+    background: linear-gradient(135deg, #7aa7b3 , #40ac3d);
+}
+
+body.light-mode .profile-card {
+    background: #f7ecec;
+}
+
+body.light-mode .profile-content h2 {
+    color: #263142;
+}
+
+body.light-mode .bio {
+    color: #667085;
+}
+
+body.light-mode .contact-btn {
+    background: #edf0f5;
+    color: #294c81;
+}
+
+body.light-mode .social-links {
+    background: #418666;
+}
+
+body.light-mode .social-links a {
+    background: #51d4b4;
+}
+
+body.light-mode .theme-buttons button {
+    background: #ffffff;
+    color: #47acc5;
+}
+
+/* Mobile Responsive */
+@media (max-width: 400px) {
+    .profile-card {
+        width: 290px;
+    }
+}
